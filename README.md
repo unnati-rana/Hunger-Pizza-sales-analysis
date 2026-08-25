@@ -69,7 +69,7 @@ This calculated measure can then be used to analyze total revenue, product perfo
 5)	We have observed that the day with the highest number of orders is Friday with a total of 3538 orders.
 6)	We have observed that the most popular pizza category is Classic having a total of 14888 pizzas ordered.
 7)	We have observed that the highest revenue-generating pizza category is Classic with total revenue of 220053.10.
-8)	We have observed that the month with the highest sales is July having total revenue of 72557.90.m
+8)	We have observed that the month with the highest sales is July having total revenue of 72557.90.
 The Hunger Pizzas Sales Analysis provides a comprehensive view of the company's sales performance by combining order, product, pizza type, pricing, and quantity information. The analysis makes it possible to identify the products and categories that contribute significantly to sales and revenue.
 By analyzing pizza sizes, categories, individual products, order quantities, dates, and ordering times, the company can identify customer preferences and high-demand periods. These insights can support better inventory management, product planning, promotional strategies, and sales forecasting.
 Overall, the project demonstrates how raw transactional data can be transformed into meaningful business insights. The findings from the analysis can help Hunger Pizzas focus on high-performing products, optimize its product portfolio, plan resources according to demand, and develop strategies to increase overall sales and revenue.
